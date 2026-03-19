@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+    <title>Student Evaluation</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#8d448d">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<style>
+    body{
+        text-align: center; 
+        background-color: rgb(151, 184, 165);
+        
+    }
+</style>
+<body>
+    <h1>Student Evaluation</h1>
+    <div id="form">
+        <input type="text" id="s1" placeholder="Enter student name">
+        <br>
+        <br>
+        <input type="text" id="pr1" placeholder="Enter professor name">
+        <br>
+        <br>
+        <input type="number" id="grade" placeholder="Enter p1 grade">
+        <br>
+        <br>
+        <button style="background-color: rgb(64, 131, 255);" id="submit">Submit</button> 
+    </div>
+
+</body>
+<script>
+    document.getElementById('submit').addEventListener('click', function() {
+    const studentName = document.getElementById('s1').value;
+    const professorName = document.getElementById('pr1').value;
+    const grade = document.getElementById('grade').value;
+
+    if (grade >= 80){
+        alert('congrats' + ' ' + s1.value + ' ' + 'PASSED!!');
+    } else {
+        alert('FAILED!!!!');
+    }
+});
+</script>
+<script>
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('/service-worker.js');
+            }
+</script>
+</html>
